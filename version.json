@@ -1,5 +1,5 @@
 {
-  "version": "1.3.58",
-  "url": "https://cdn.jsdelivr.net/gh/meteorforever1314/celia-starfrost-ota@7259f98400f2ef294e66f9ebc84115ae9f2786d3/ota-bundle.zip",
-  "fallbackUrl": "https://raw.githubusercontent.com/meteorforever1314/celia-starfrost-ota/main/ota-bundle.zip?v=1.3.58"
+  "version": "1.3.59",
+  "url": "https://cdn.jsdelivr.net/gh/meteorforever1314/celia-starfrost-ota@55941a19cb9834147cbb97cc9d65f02d84b61b21/ota-bundle.zip",
+  "fallbackUrl": "https://raw.githubusercontent.com/meteorforever1314/celia-starfrost-ota/main/ota-bundle.zip?v=1.3.59"
 }
